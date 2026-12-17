@@ -13,7 +13,7 @@ for (const s of phantom.spheres) {
  console.log(`PHANTOM ${s.scanner} ${s.seriesId} true=${s.trueDiameterMm.toFixed(1)}mm measured=${measured.toFixed(2)}mm abs_error=${error.toFixed(2)}mm ${pass?'PASS':'FAIL'}`);
 }
 for (const s of phantom.huSamples) {
- const hu = toHu(s.storedValue, s.slope, s.intercept);
+ const hu = toHU(s.storedValue, s.slope, s.intercept);
  const pass = Math.abs(hu-s.expectedHU)<=5;
  if(!pass) failed++;
  console.log(`HU ${s.scanner} ${s.seriesId} stored=${s.storedValue} measured=${hu} expected=${s.expectedHU} ${pass?'PASS':'FAIL'}`);
