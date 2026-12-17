@@ -4,7 +4,7 @@
     "baselineSum": 80,
     "nadirSum": 80,
     "currentSum": 64,
-    "reportedCall": "Partial response",
+    "reportedCall": "Stable disease",
     "thresholdMask": {
       "mergedDiameterMm": 41
     }
@@ -24,7 +24,7 @@
     "baselineSum": 80,
     "nadirSum": 50,
     "currentSum": 62,
-    "reportedCall": "Stable disease",
+    "reportedCall": "Progressive disease",
     "thresholdMask": {
       "mergedDiameterMm": 41
     }
@@ -44,7 +44,7 @@
     "baselineSum": 52,
     "nadirSum": 52,
     "currentSum": 66,
-    "reportedCall": "Stable disease",
+    "reportedCall": "Progressive disease",
     "thresholdMask": {
       "mergedDiameterMm": 31
     }
