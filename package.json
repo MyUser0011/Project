@@ -1,0 +1,18 @@
+{
+  "name": "ct-trial-measurement-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "node scripts/run-qc.js && next build",
+    "start": "next start",
+    "lint": "next lint",
+    "qc": "node scripts/run-qc.js"
+  },
+  "dependencies": {
+    "next": "14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {}
+}

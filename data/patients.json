@@ -1,0 +1,44 @@
+[
+  {
+    "id": "P-101",
+    "baselineSum": 80,
+    "nadirSum": 80,
+    "currentSum": 64,
+    "reportedCall": "Partial response"
+  },
+  {
+    "id": "P-102",
+    "baselineSum": 60,
+    "nadirSum": 60,
+    "currentSum": 57,
+    "reportedCall": "Stable disease"
+  },
+  {
+    "id": "P-103",
+    "baselineSum": 80,
+    "nadirSum": 50,
+    "currentSum": 62,
+    "reportedCall": "Stable disease"
+  },
+  {
+    "id": "P-104",
+    "baselineSum": 45,
+    "nadirSum": 45,
+    "currentSum": 30,
+    "reportedCall": "Partial response"
+  },
+  {
+    "id": "P-105",
+    "baselineSum": 52,
+    "nadirSum": 52,
+    "currentSum": 66,
+    "reportedCall": "Stable disease"
+  },
+  {
+    "id": "P-106",
+    "baselineSum": 70,
+    "nadirSum": 70,
+    "currentSum": 70,
+    "reportedCall": "Stable disease"
+  }
+]

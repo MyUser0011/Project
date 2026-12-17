@@ -1,0 +1,46 @@
+{
+  "spheres": [
+    {
+      "scanner": "CT-A",
+      "seriesId": "A-PH-01",
+      "trueDiameterMm": 10,
+      "pixelDiameter": 12.5
+    },
+    {
+      "scanner": "CT-A",
+      "seriesId": "A-PH-02",
+      "trueDiameterMm": 20,
+      "pixelDiameter": 25
+    },
+    {
+      "scanner": "CT-B",
+      "seriesId": "B-PH-01",
+      "trueDiameterMm": 10,
+      "pixelDiameter": 10
+    },
+    {
+      "scanner": "CT-B",
+      "seriesId": "B-PH-02",
+      "trueDiameterMm": 20,
+      "pixelDiameter": 20
+    }
+  ],
+  "huSamples": [
+    {
+      "scanner": "CT-A",
+      "seriesId": "A-HU-01",
+      "storedValue": 120,
+      "slope": 1,
+      "intercept": -100,
+      "expectedHU": 20
+    },
+    {
+      "scanner": "CT-B",
+      "seriesId": "B-HU-01",
+      "storedValue": 80,
+      "slope": 2,
+      "intercept": -100,
+      "expectedHU": 60
+    }
+  ]
+}
