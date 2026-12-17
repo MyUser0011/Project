@@ -4,7 +4,7 @@
     "baselineSum": 80,
     "nadirSum": 80,
     "currentSum": 64,
-    "reportedCall": "Partial response"
+    "reportedCall": "Stable disease"
   },
   {
     "id": "P-102",
@@ -18,7 +18,7 @@
     "baselineSum": 80,
     "nadirSum": 50,
     "currentSum": 62,
-    "reportedCall": "Stable disease"
+    "reportedCall": "Progressive disease"
   },
   {
     "id": "P-104",
@@ -32,7 +32,7 @@
     "baselineSum": 52,
     "nadirSum": 52,
     "currentSum": 66,
-    "reportedCall": "Stable disease"
+    "reportedCall": "Progressive disease"
   },
   {
     "id": "P-106",
