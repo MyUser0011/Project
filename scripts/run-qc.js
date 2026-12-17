@@ -6,7 +6,7 @@ const cases = JSON.parse(fs.readFileSync(path.join(__dirname,'..','data','patien
 console.log('CT_TRIAL_QC_START release=v1.0-legacy');
 let failed = 0;
 for (const s of phantom.spheres) {
- const measured = measureSphere(s.trueDiameterMm, s.pixelDiameter);
+ const measured = measureSphere(s);
  const error = Math.abs(measured-s.trueDiameterMm);
  const pass = error <= 1;
  if(!pass) failed++;
