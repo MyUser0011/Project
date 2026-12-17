@@ -4,25 +4,29 @@
       "scanner": "CT-A",
       "seriesId": "A-PH-01",
       "trueDiameterMm": 10,
-      "pixelDiameter": 12.5
+      "pixelDiameter": 12.5,
+      "pixelSpacingMm": 0.8
     },
     {
       "scanner": "CT-A",
       "seriesId": "A-PH-02",
       "trueDiameterMm": 20,
-      "pixelDiameter": 25
+      "pixelDiameter": 25,
+      "pixelSpacingMm": 0.8
     },
     {
       "scanner": "CT-B",
       "seriesId": "B-PH-01",
       "trueDiameterMm": 10,
-      "pixelDiameter": 10
+      "pixelDiameter": 10,
+      "pixelSpacingMm": 1.0
     },
     {
       "scanner": "CT-B",
       "seriesId": "B-PH-02",
       "trueDiameterMm": 20,
-      "pixelDiameter": 20
+      "pixelDiameter": 20,
+      "pixelSpacingMm": 1.0
     }
   ],
   "huSamples": [
